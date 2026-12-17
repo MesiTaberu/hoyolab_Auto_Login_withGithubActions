@@ -15,8 +15,10 @@ workflow 名は `Auto Hoyolab Check-in` です。
 
 ## GitHub Actions の自動無効化について
 
-GitHub Actions の scheduled workflow は、リポジトリに 60 日間アクティビティがないと自動的に無効化されることがあります。  
-無効化されそうな場合や定期実行が止まった場合は、`Actions` タブから対象 workflow を開いて有効化してください。
+GitHub Actions の scheduled workflow は、リポジトリに 60 日間アクティビティがないと自動的に無効化されることがあります。
+
+- **無効化の予告が届いたら**、期限前に README の修正などをコミットし、GitHub に反映してください。
+- **すでに無効になっていたら**、`Actions` タブで対象のワークフローを選び、`Enable workflow` をクリックしてください。
 
 このリポジトリで定期実行される主な workflow:
 
